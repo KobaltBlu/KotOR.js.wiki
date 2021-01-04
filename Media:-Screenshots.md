@@ -1,4 +1,3 @@
-## Screenshots
 
 **KotOR.js Launcher**
 ![KotOR.js Launcher](https://raw.githubusercontent.com/KobaltBlu/KotOR.js/master/images/screenshots/KotOR-js-Launcher-001.jpg)
