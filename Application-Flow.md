@@ -7,7 +7,7 @@ Once main.js is run in nodeJS it does a few key things
 
 Inside the `createLauncherWindow()` method it creates a new `BrowserWindow` (Think of it like a chrome tab) pointing to the "launcher/launcher.html" file.
 
-Inside the new Launcher BrowserWindow everything works pretty much the same as any webpage. The main difference is that we have access to node, which allows use to communicate with and use node modules.
+Inside the new Launcher BrowserWindow everything works pretty much the same as any webpage. The main difference is that we have access to node, which allows us to communicate with and use node modules.
 
 The launcher window requires in `const {ipcRenderer} = require('electron');` which allows us to communicate back with `ipcMain` in main.js. `ipcMain` inside main.js will be listening for a message called `"launch_profile"`. This message will be sent from the launcher window when a user opens either of the KotOR games, or the modding suite.
 
