@@ -22,4 +22,4 @@ All that would need to be added to this file is one CExoString field called "Nam
 Any 2DA files inside the mod's folder will be loaded into the engine with the namespace value set in the mod.json file. When a GFF file is loaded that has the Namespace field it will use the namespaced 2DA or fallback to the original 2DA.
 ***
 **dialog.TLK File:**
-If a dialog.TLK file is present in the mod's folder it be loaded into the engine with the namespace value set in the mod.json file. When a GFF file is loaded that has the Namespace field it will use the namespaced dialog.TLK or fallback to the original dialog.TLK.
+If a dialog.TLK file is present in the mod's folder it will be loaded into the engine with the namespace value set in the mod.json file. When a GFF file is loaded that has the Namespace field it will use the namespaced dialog.TLK or fallback to the original dialog.TLK.
